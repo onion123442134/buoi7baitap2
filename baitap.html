@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chuyển đổi tiền tệ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+        }
+        td {
+            padding: 8px;
+        }
+        input, select, button {
+            padding: 6px;
+            font-size: 14px;
+        }
+        button {
+            background-color: #a78bfa;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button:hover {
+            background-color: #8b5cf6;
+        }
+        .result {
+            margin-top: 10px;
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+<h2>Chuyển đổi tiền tệ</h2>
+
+<table>
+    <tr>
+        <td>Amount</td>
+        <td>From Currency</td>
+        <td>To Currency</td>
+    </tr>
+    <tr>
+        <td><input type="number" id="money"></td>
+        <td>
+            <select id="fromCurrency">
+                <option value="26000">VND</option>
+                <option value="1">USD</option>
+            </select>
+        </td>
+        <td>
+            <select id="toCurrency">
+                <option value="1">USD</option>
+                <option value="26000">VND</option>
+            </select>
+        </td>
+        <td>
+            <button onclick="convertCurrency()">Convert</button>
+        </td>
+    </tr>
+</table>
+
+<p id="result"></p>
+
+<script src="baitap.js"></script>
+</body>
+</html>
